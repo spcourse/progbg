@@ -194,15 +194,11 @@ Week 5:
 
 Week 6:
     Werkcolleges:
-    Overzicht: /ais/ai_cognitie
+    Overzicht: /ais/ai_vertrouwen
     Huiswerk:
         "[deadline: wo 2 dec]":
-        "[TODO] Tekst":
+        "Large Language Models": /ais/large_language_models
         "Submit": /submit/ai/week6
-    Argumenteren:
-        "[deadline: ma 7 dec]":
-        Argumenteren: /ais/week6_schrijven_argumenteren
-        "Submit": /submit/argumenteren/week6
     "_______________________":
     Python opdrachten:
     "[deadline: do 3 dec]":
