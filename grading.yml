@@ -82,6 +82,17 @@ grades:
     6afgetekend: *python-discuss
     7afgetekend: *python-discuss-2c
 
+    hackathon:
+        type: float
+        subgrades:
+            samengewerkt: boolean
+            deel1: boolean
+            deel2: boolean
+            deel3: boolean
+        calculation: 1 + -6 * samengewerkt + -1 * deel1 + -1 * deel2 + -1 * deel3
+        hide_calculated: false
+        is_test: true
+
     1ai: *check
     2ai: *check
     3ai: *check
@@ -108,6 +119,7 @@ afgetekend:
         5afgetekend: 1
         6afgetekend: 1
         7afgetekend: 1
+        hackathon: 1
 
 huiswerk:
     show_progress: true
