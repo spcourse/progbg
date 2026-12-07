@@ -280,8 +280,19 @@ maximaal een 10.
 
 ### Tentamens {#tentamens}
 
-- **Tentamen Programmeren:** digitaal, op de computer, in een gecontroleerde omgeving.
-  Je schrijft een aantal kleine programma's. TODO: duur en hulpmiddelen (cheatsheet?).
+- **Tentamen Programmeren** (ma 14 december, 15:00–18:00, REC A3.06–A3.08): digitaal,
+  in de online editor op progbg.proglab.nl. Je schrijft korte Python-programma's in
+  **6 opdrachten**.
+  - **Print de [cheatsheet](/cheatsheet) en neem hem mee.** Een geprinte cheatsheet is
+    toegestaan. 
+  - Neem je studentenkaart of ID mee.
+  - Je mag de cursuswebsite als bron gebruiken. Externe modules (zoals `numpy` of `csv`)
+    gebruik je niet, tenzij de opdracht zegt dat het mag.
+  - Je wordt alleen beoordeeld op **correctheid**; stijl en commentaar tellen niet mee.
+    Met de Checkpy-knop kun je je werk controleren, maar het nakijken gebeurt met de
+    hand: ook een oplossing die niet door Checkpy komt, kan goed gerekend worden.
+  - Cijfer: 1 + 1,5 punt per correcte opdracht. Met 3 correcte opdrachten haal je een 5,5
+    (voldoende), met alle 6 een 10.
 - **Tentamen AI en Samenleving:** schriftelijk. TODO: vorm en hulpmiddelen.
 
 ## Leerdoelen {#leerdoelen}
