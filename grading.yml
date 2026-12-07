@@ -41,7 +41,16 @@ templates:
         hide_calculated: true
         is_test: true
 
-    5: &check
+    5: &manual-exam
+        type: float
+        subgrades:
+            cijfer: float
+            checkpy: correctness_score
+        calculation: cijfer
+        hide_calculated: true
+        is_test: true
+
+    6: &check
         type: pass
         subgrades:
           gehaald: boolean
@@ -107,6 +116,7 @@ grades:
     6argumenteren: *check
 
     tussentoets: *manual
+    oefententamen: *manual-exam
 
 
 afgetekend:
