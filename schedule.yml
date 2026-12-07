@@ -224,7 +224,6 @@ Week 7:
         Oefententamen (AI): /ais/oefententamen
     "_______________________":
     Python opdrachten:
-    "Oefententamen (Programmeren)": /tentamens/oefententamen
     "[deadline: vr 11 dec]":
     "Codebespreking week 5 en 6": /bespreking/week7
     7.1 Gradient Descent:
@@ -238,3 +237,5 @@ Week 7:
         "Niet nodig voor een voldoende, maar wel voor een hoog cijfer":
         "[icon:person-fill-gear] Logistic Regression": /gradient-descent/logistic
         Submit Logistic Regression: /submit/prog/week7/s2b
+    Oefententamen:
+        "Oefententamen (Programmeren)": /tentamens/oefententamen
