@@ -181,3 +181,9 @@ python-submits:
         7_1prog: 1
         7_2aprog: 1
         7_2bprog: 1
+
+
+oefententamens:
+    show_progress: true
+    submits:
+        oefententamen: 1
