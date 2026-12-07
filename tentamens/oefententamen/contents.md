@@ -1,12 +1,9 @@
-# Oefententamens
+# Oefententamen Programmeren
 
-### Oefententamen 1 (tijdens HC)
+Dit oefententamen heeft dezelfde vorm als het tentamen van maandag 14 december: 6 opdrachten
+waarin je korte Python-programma's schrijft. Maak het als een echt tentamen, en gebruik
+de geprinte [cheatsheet](/cheatsheet) die je ook op het tentamen meeneemt.
 
-* Download: [oefententamen 1](oefententamen1.pdf)
-* Editor voor dit tentamen is gesloten (je kan oefenen in je eigen programmeeromgeving).
-
-### Oefententamen 2
-
-* Download: [oefententamen 2](oefententamen2.pdf)
-* Maak in de tentameneditor: <br>
-[editor](exam_button:oefententamen2)
+* Download: [oefententamen](oefententamen.pdf)
+* Maak het in de tentameneditor: <br>
+[editor](exam_button:oefententamen)

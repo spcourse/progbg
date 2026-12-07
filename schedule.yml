@@ -221,7 +221,7 @@ Week 7:
         Kapor VS Kurzweil: /ais/kurzweil_kapor
         "Submit": /submit/ai/week7
         "[deadline: Do 10 dec]":
-        Oefententamen: /ais/oefententamen
+        Oefententamen AI: /ais/oefententamen
     "_______________________":
     Python opdrachten:
     "[deadline: vr 11 dec]":
@@ -237,3 +237,4 @@ Week 7:
         "Niet nodig voor een voldoende, maar wel voor een hoog cijfer":
         "[icon:person-fill-gear] Logistic Regression": /gradient-descent/logistic
         Submit Logistic Regression: /submit/prog/week7/s2b
+    "Oefententamen Programmeren": /tentamens/oefententamen
