@@ -238,4 +238,5 @@ Week 7:
         "[icon:person-fill-gear] Logistic Regression": /gradient-descent/logistic
         Submit Logistic Regression: /submit/prog/week7/s2b
     "_______________________":
-    "Oefententamen (Programmeren)": /tentamens/oefententamen
+    Oefententamens:
+        "Oefententamen (Programmeren)": /tentamens/oefententamen
