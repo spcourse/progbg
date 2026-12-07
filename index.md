@@ -274,6 +274,10 @@ Voor de hoor- en werkcolleges lees je de literatuur en oefen je met argumenteren
 Voor de hackathon krijg je een participatiecijfer. Je groep krijgt dat cijfer alleen als
 **iedereen** in de groep goed meedoet en begrijpt hoe jullie chatbot werkt. Je bent dus als groep verantwoordelijk dat iedereen in de groep mee kan komen.
 
+Het cijfer is als volgt opgebouwd: je begint met een 1. Goed samenwerken brengt je op een
+7, en elk afgerond deel van de opdracht (deel 1, 2 en 3) levert 1 punt extra op, tot
+maximaal een 10.
+
 ### Tentamens {#tentamens}
 
 - **Tentamen Programmeren:** digitaal, op de computer, in een gecontroleerde omgeving.
