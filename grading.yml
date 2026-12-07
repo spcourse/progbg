@@ -45,6 +45,8 @@ templates:
         type: float
         subgrades:
             cijfer: float
+            checkpy: float
+        automatic:
             checkpy: correctness_score
         calculation: cijfer
         hide_calculated: true
