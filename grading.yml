@@ -118,7 +118,11 @@ grades:
     6argumenteren: *check
 
     tussentoets: *manual
+    tentamen: *manual-exam
+
     oefententamen: *manual-exam
+
+
 
 
 afgetekend:
@@ -156,6 +160,7 @@ tentamens:
     show_progress: true
     submits:
         tussentoets: 1
+        tentamen: 1
 
 python-submits:
     show_progress: true
